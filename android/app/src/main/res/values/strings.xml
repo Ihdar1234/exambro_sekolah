@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ExamBrowser</string>
+    <string name="title_activity_main">ExamBrowser</string>
+    <string name="package_name">com.cbt.exambro</string>
+    <string name="custom_url_scheme">com.cbt.exambro</string>
+</resources>

@@ -1,0 +1,20 @@
+﻿{
+  "appId": "com.exambro.mobile",
+  "appName": "ExamBrowser",
+  "webDir": "out",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#1e1b4b",
+    "useLegacyBridge": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#1e1b4b",
+      "showSpinner": false
+    }
+  }
+}
